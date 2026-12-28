@@ -1,0 +1,27 @@
+# Schema version of this review format (always 1)
+contract = 1
+# Category name from the design repository's form.toml (e.g. voice, image, look)
+category = ""
+# Entry path the description gets or already has (e.g. ada or ada/at-work)
+entry = ""
+# Trial in cdse (<category>/<name>, e.g. voice/ada), or "" for a direct live-entry correction
+trial = ""
+# Full git commit hash of cdse (or of the category repository for a direct correction)
+commit = ""
+# Chosen candidate letter (e.g. "b"), or "" when decision is again, rest, or direct correction
+chosen = ""
+# Gate decision: graduate, again, or rest
+decision = ""
+# Who judged at the gate: person
+by = ""
+# One-line summary of the judgment (or exact correction sentence when trial is "")
+about = ""
+
+# Required for decision = "again"; optional for graduate and rest (remove block if unused)
+[[remark]]
+# Candidate letter ("a", "b", ...), "all", or "" when trial is ""
+candidate = ""
+# Field id from the category's form.toml, or "whole"
+field = ""
+# Short observation: where, what missed or held, and direction
+note = ""
