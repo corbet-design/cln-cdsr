@@ -14,14 +14,27 @@ chosen = ""
 decision = ""
 # Who judged at the gate: person
 by = ""
+# Exact words the person spoke or wrote, verbatim (optional)
+said = ""
 # One-line summary of the judgment (or exact correction sentence when trial is "")
 about = ""
+
+# Optional: what was offered for each blind candidate (remove block if unused)
+[[offer]]
+# Candidate letter from cdse ("a", "b", ...; map any shuffled display slot back before writing)
+label = ""
+# Path to a picture or playable file for this slot, or "" for text-only
+media = ""
+# One short line shown with this slot
+line = ""
 
 # Required for decision = "again"; optional for graduate and rest (remove block if unused)
 [[remark]]
 # Candidate letter ("a", "b", ...), "all", or "" when trial is ""
 candidate = ""
+# Exact words from the person this remark came from, verbatim (optional)
+said = ""
 # Field id from the category's form.toml, or "whole"
 field = ""
-# Short observation: where, what missed or held, and direction
+# Short observation: where (frame or second on timed works), what missed or held, and direction
 note = ""

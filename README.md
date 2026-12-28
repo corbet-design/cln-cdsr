@@ -13,7 +13,7 @@
 
 | Path | Holds |
 |---|---|
-| [guide.md](guide.md) | blind presentation, turning a sentence into a decision and remarks, `"a, but warmer"`, and recipes for `graduate`, `again`, `rest` |
+| [guide.md](guide.md) | blind offers and picks, reading remarks verbatim, `"a, but warmer"`, and recipes for `graduate`, `again`, `rest` |
 | [template.toml](template.toml) | empty review template with one comment line per key |
 | [reviews/](reviews/README.md) | `reviews/<category>/<entry path>/<date>-<name>.toml`, one gate decision each |
 | `.ci/` | `reviews_check.py` and `runner-suite.json` |
