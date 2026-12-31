@@ -16,7 +16,6 @@
 | [guide.md](guide.md) | blind offers and picks, reading remarks verbatim, `"a, but warmer"`, and recipes for `graduate`, `again`, `rest` |
 | [template.toml](template.toml) | empty review template with one comment line per key |
 | [reviews/](reviews/README.md) | `reviews/<category>/<entry path>/<date>-<name>.toml`, one gate decision each |
-| `tools/` | `reviews_check.py`: what `cds check` does not yet refuse here |
 
 `cds check .` checks this repository; `cds` comes from <https://git.corbet.ch/corbet-design/cln-cds>.
 
