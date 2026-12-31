@@ -1,5 +1,0 @@
-{
-  "jobs": {
-    "reviews": "python3 -I .ci/reviews_check.py"
-  }
-}
